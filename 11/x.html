@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>معرض رستم للسيارات</title>
+
+<link rel="stylesheet" href="x.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+<i class="fas fa-car"></i>
+<h1 data-lang="title">معرض رستم للسيارات</h1>
+</div>
+
+<nav>
+
+<a href="#home" data-lang="nav1">الرئيسية</a>
+
+<a href="#cars" data-lang="nav2">السيارات</a>
+
+<a href="#history" data-lang="nav3">تاريخ المعرض</a>
+
+<a href="#agents" data-lang="nav4">الوكلاء</a>
+
+<a href="#contact" data-lang="nav5">التواصل</a>
+
+</nav>
+
+<div class="controls">
+
+<select id="language">
+
+<option value="ar">العربية</option>
+
+<option value="ku">کوردی</option>
+
+<option value="en">English</option>
+
+<option value="tr">Türkçe</option>
+
+</select>
+
+<button id="themeToggle">
+🌙
+</button>
+
+</div>
+
+</header>
+
+<!-- HERO -->
+
+<section id="home" class="hero">
+
+<div class="hero-content">
+
+<h2 data-lang="heroTitle">
+أكبر معرض سيارات في أربيل
+</h2>
+
+<p data-lang="heroText">
+سيارات صغيرة وكبيرة وشاحنات وسيارات فاخرة
+بأفضل الأسعار وأحدث الموديلات.
+</p>
+
+<a href="#cars" class="btn"
+data-lang="heroBtn">
+استكشف السيارات
+</a>
+
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats">
+
+<div class="stat">
+<h3>20+</h3>
+<p data-lang="stat1">شركة سيارات</p>
+</div>
+
+<div class="stat">
+<h3>500+</h3>
+<p data-lang="stat2">سيارة متوفرة</p>
+</div>
+
+<div class="stat">
+<h3>15</h3>
+<p data-lang="stat3">دولة وكيل</p>
+</div>
+
+<div class="stat">
+<h3>24/7</h3>
+<p data-lang="stat4">خدمة العملاء</p>
+</div>
+
+</section>
+
+<!-- CARS -->
+
+<section id="cars">
+
+<h2 class="section-title"
+data-lang="carsTitle">
+أنواع السيارات
+</h2>
+
+<div class="cars-grid">
+    <!-- CAR 1 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900"
+alt="Toyota">
+
+<h3>Toyota Land Cruiser</h3>
+
+<ul>
+<li>السعر: 65,000$</li>
+<li>الألوان: أبيض - أسود - فضي</li>
+<li>المحرك: 4000cc</li>
+<li>الاستخدام: سفر وعائلات وطرق طويلة</li>
+</ul>
+
+</div>
+
+<!-- CAR 2 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=900"
+alt="BMW">
+
+<h3>BMW X5</h3>
+
+<ul>
+<li>السعر: 72,000$</li>
+<li>الألوان: أسود - أزرق - أبيض</li>
+<li>المحرك: 3000cc</li>
+<li>الاستخدام: فخامة وتنقل يومي</li>
+</ul>
+
+</div>
+
+<!-- CAR 3 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=900"
+alt="Mercedes">
+
+<h3>Mercedes G-Class</h3>
+
+<ul>
+<li>السعر: 145,000$</li>
+<li>الألوان: أسود - أبيض - رمادي</li>
+<li>المحرك: V8</li>
+<li>الاستخدام: فخامة وطرق جبلية</li>
+</ul>
+
+</div>
+
+<!-- CAR 4 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=900"
+alt="Audi">
+
+<h3>Audi Q8</h3>
+
+<ul>
+<li>السعر: 85,000$</li>
+<li>الألوان: أبيض - فضي - أزرق</li>
+<li>المحرك: 3000cc</li>
+<li>الاستخدام: مدينة وسفر</li>
+</ul>
+
+</div>
+
+<!-- CAR 5 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=900"
+alt="Ford">
+
+<h3>Ford Raptor</h3>
+
+<ul>
+<li>السعر: 78,000$</li>
+<li>الألوان: أسود - أحمر - رمادي</li>
+<li>المحرك: V6 Turbo</li>
+<li>الاستخدام: طرق وعرة وشحن</li>
+</ul>
+
+</div>
+
+<!-- CAR 6 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=900"
+alt="Chevrolet">
+
+<h3>Chevrolet Tahoe</h3>
+
+<ul>
+<li>السعر: 68,000$</li>
+<li>الألوان: أسود - أبيض</li>
+<li>المحرك: V8</li>
+<li>الاستخدام: عائلات وسفر</li>
+</ul>
+
+</div>
+
+<!-- CAR 7 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1494905998402-395d579af36f?w=900"
+alt="Nissan">
+
+<h3>Nissan Patrol</h3>
+
+<ul>
+<li>السعر: 63,000$</li>
+<li>الألوان: أبيض - ذهبي - أسود</li>
+<li>المحرك: 4000cc</li>
+<li>الاستخدام: رحلات وصحراء</li>
+</ul>
+
+</div>
+
+<!-- CAR 8 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=900"
+alt="Hyundai">
+
+<h3>Hyundai Tucson</h3>
+
+<ul>
+<li>السعر: 29,000$</li>
+<li>الألوان: أبيض - أزرق - رمادي</li>
+<li>المحرك: 2500cc</li>
+<li>الاستخدام: مدينة وعائلة</li>
+</ul>
+
+</div>
+
+<!-- CAR 9 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?w=900"
+alt="Kia">
+
+<h3>Kia Sportage</h3>
+
+<ul>
+<li>السعر: 31,000$</li>
+<li>الألوان: أبيض - أسود - أحمر</li>
+<li>المحرك: 2400cc</li>
+<li>الاستخدام: تنقل يومي</li>
+</ul>
+
+</div>
+
+<!-- CAR 10 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1493238792000-8113da705763?w=900"
+alt="Honda">
+
+<h3>Honda Accord</h3>
+
+<ul>
+<li>السعر: 28,000$</li>
+<li>الألوان: فضي - أبيض - أسود</li>
+<li>المحرك: 2000cc</li>
+<li>الاستخدام: مدينة وعمل</li>
+</ul>
+
+</div>
+<!-- CAR 11 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1504215680853-026ed2a45def?w=900"
+alt="Volkswagen">
+
+<h3>Volkswagen Touareg</h3>
+
+<ul>
+<li>السعر: 58,000$</li>
+<li>الألوان: أبيض - أسود - رمادي</li>
+<li>المحرك: 3000cc</li>
+<li>الاستخدام: عائلي وسفر</li>
+</ul>
+
+</div>
+
+<!-- CAR 12 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=900"
+alt="Lexus">
+
+<h3>Lexus LX600</h3>
+
+<ul>
+<li>السعر: 115,000$</li>
+<li>الألوان: أبيض - أسود - ذهبي</li>
+<li>المحرك: V6 Twin Turbo</li>
+<li>الاستخدام: فخامة ورحلات</li>
+</ul>
+
+</div>
+
+<!-- CAR 13 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=900"
+alt="Porsche">
+
+<h3>Porsche Cayenne</h3>
+
+<ul>
+<li>السعر: 102,000$</li>
+<li>الألوان: أسود - أبيض - أزرق</li>
+<li>المحرك: 4000cc</li>
+<li>الاستخدام: رياضية وفاخرة</li>
+</ul>
+
+</div>
+
+<!-- CAR 14 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=900"
+alt="Tesla">
+
+<h3>Tesla Model X</h3>
+
+<ul>
+<li>السعر: 95,000$</li>
+<li>الألوان: أبيض - أسود - أحمر</li>
+<li>الاستخدام: كهربائية ذكية</li>
+<li>المدى: 560 كم</li>
+</ul>
+
+</div>
+
+<!-- CAR 15 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=900"
+alt="Jeep">
+
+<h3>Jeep Wrangler</h3>
+
+<ul>
+<li>السعر: 52,000$</li>
+<li>الألوان: أخضر - أسود - أبيض</li>
+<li>المحرك: 3600cc</li>
+<li>الاستخدام: طرق جبلية وصحراوية</li>
+</ul>
+
+</div>
+
+<!-- CAR 16 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=900"
+alt="GMC">
+
+<h3>GMC Yukon</h3>
+
+<ul>
+<li>السعر: 75,000$</li>
+<li>الألوان: أبيض - أسود - رمادي</li>
+<li>المحرك: V8</li>
+<li>الاستخدام: عائلي وسفر</li>
+</ul>
+
+</div>
+
+<!-- CAR 17 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=900"
+alt="Land Rover">
+
+<h3>Land Rover Defender</h3>
+
+<ul>
+<li>السعر: 88,000$</li>
+<li>الألوان: أخضر - أسود - أبيض</li>
+<li>المحرك: 3000cc</li>
+<li>الاستخدام: مغامرات وطرق وعرة</li>
+</ul>
+
+</div>
+
+<!-- CAR 18 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=900"
+alt="Volvo">
+
+<h3>Volvo XC90</h3>
+
+<ul>
+<li>السعر: 67,000$</li>
+<li>الألوان: فضي - أبيض - أسود</li>
+<li>المحرك: 2500cc</li>
+<li>الاستخدام: عائلي وآمن</li>
+</ul>
+
+</div>
+
+<!-- CAR 19 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900"
+alt="Mitsubishi">
+
+<h3>Mitsubishi Pajero</h3>
+
+<ul>
+<li>السعر: 45,000$</li>
+<li>الألوان: أبيض - فضي - أسود</li>
+<li>المحرك: 3500cc</li>
+<li>الاستخدام: رحلات وعائلة</li>
+</ul>
+
+</div>
+
+<!-- CAR 20 -->
+
+<div class="car-card">
+
+<img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=900"
+alt="Suzuki">
+
+<h3>Suzuki Jimny</h3>
+
+<ul>
+<li>السعر: 27,000$</li>
+<li>الألوان: أخضر - أصفر - أبيض</li>
+<li>المحرك: 1500cc</li>
+<li>الاستخدام: مدينة ومغامرات خفيفة</li>
+</ul>
+
+</div>
+
+</div>
+</section>
+
+<!-- HISTORY -->
+
+<section id="history" class="history">
+
+<h2 class="section-title">
+تاريخ معرض رستم
+</h2>
+
+<p>
+تأسس معرض رستم للسيارات عام 2005 في أربيل،
+وأصبح من أكبر معارض السيارات في المنطقة،
+ويقدم سيارات صغيرة وكبيرة وشاحنات وسيارات فاخرة
+بضمان وخدمات ما بعد البيع.
+</p>
+
+</section>
+
+<!-- AGENTS -->
+
+<section id="agents">
+
+<h2 class="section-title">
+الوكلاء والشركاء
+</h2>
+
+<div class="agents-grid">
+
+<div class="agent-box">ألمانيا</div>
+<div class="agent-box">فرنسا</div>
+<div class="agent-box">إيطاليا</div>
+<div class="agent-box">تركيا</div>
+<div class="agent-box">الإمارات</div>
+<div class="agent-box">الولايات المتحدة</div>
+<div class="agent-box">اليابان</div>
+<div class="agent-box">كوريا الجنوبية</div>
+
+</div>
+
+</section>
+
+<!-- WORK HOURS -->
+
+<section class="hours">
+
+<h2 class="section-title">
+أوقات الدوام
+</h2>
+
+<ul>
+<li>السبت: 9:00 - 20:00</li>
+<li>الأحد: 9:00 - 20:00</li>
+<li>الاثنين: 9:00 - 20:00</li>
+<li>الثلاثاء: 9:00 - 20:00</li>
+<li>الأربعاء: 9:00 - 20:00</li>
+<li>الخميس: 9:00 - 20:00</li>
+<li>الجمعة: عطلة</li>
+</ul>
+
+</section>
+
+<!-- CONTACT -->
+ <section id="contact">
+
+<h2 class="section-title">
+تواصل معنا
+</h2>
+
+<form id="contactForm">
+
+<input type="text"
+placeholder="الاسم الكامل"
+required>
+
+<input type="email"
+placeholder="البريد الإلكتروني"
+required>
+
+<textarea
+placeholder="اكتب رسالتك هنا"
+required></textarea>
+
+<button type="submit">
+إرسال
+</button>
+
+</form>
+
+<div class="contact-info">
+
+<p>📞 +964 750 123 4567</p>
+
+<p>📧 info@rustamcars.com</p>
+
+<p>📍 أربيل - شارع 100 متر</p>
+
+</div>
+
+</section>
+
+<!-- GOOGLE MAP -->
+
+<section class="map-section">
+
+<iframe
+src="https://maps.google.com/maps?q=erbil&t=&z=13&ie=UTF8&iwloc=&output=embed"
+loading="lazy">
+</iframe>
+
+</section>
+
+<footer>
+
+<h3>Rustam Cars Showroom © 2026</h3>
+
+<p>
+الجودة - الثقة - أفضل الأسعار
+</p>
+
+</footer>
+
+<script src="x.js"></script>
+
+</body>
+</html>
